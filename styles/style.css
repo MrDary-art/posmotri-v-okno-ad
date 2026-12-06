@@ -288,6 +288,7 @@ ol {
 }
 
 .content__video-card-title {
+  margin-block-end: 6px;
   overflow: hidden;
   font-family: Oswald, sans-serif;
   font-size: 30px;
